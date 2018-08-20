@@ -1,3 +1,5 @@
+## user related to another user
+
 * A Viewer (or Normal user) can view the reviews of any movie. The review details card shows the writer of that review (i.e. the critic who has written that review). The viewer might want to follow his favorite critics. He can do so by going into his profile and clicking the follow button. As soon as the viewer starts following the critic, the list of critic that he follows is populated with the name of that critic.
 
 **Viewer -> Watchlist -> movie -> View Reviews -> Click on critic -> Follow**
