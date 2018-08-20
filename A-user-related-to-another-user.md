@@ -19,4 +19,4 @@ User can search for movies with title.
 
 * Search for recommendations based on the movie in his watchlist (which gives 20 recommendations based on any particular movie)
 
-** Viewer -> My profile -> Watchlist -> Movie -> Show Recommendations -> list of recommended movies**
+**Viewer -> My profile -> Watchlist -> Movie -> Show Recommendations -> list of recommended movies**
