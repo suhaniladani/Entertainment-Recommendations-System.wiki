@@ -1,4 +1,4 @@
-## A user views details of a particular domain object listed in the search results
+A user views details of a particular domain object listed in the search results
 
 * Clicking on show details would display the details of that particular movie.
 
