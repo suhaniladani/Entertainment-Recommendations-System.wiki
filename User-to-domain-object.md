@@ -1,3 +1,5 @@
+## A user views details of a particular domain object listed in the search results
+
 * Clicking on show details would display the details of that particular movie.
 
 **User -> Search movie by title -> show details -> details of the movie**
