@@ -7,3 +7,5 @@ A domain object related to another domain object
 * Critic can write a review for a movie. Thus every movie could have a set of reviews that are written by multiple critics.
 
 * The movies in the watchlist are all associated with set of recommendations. Clicking on show recommendations would display the list of recommended movies based on that movie.
+
+**Viewer -> My profile -> Watchlist -> Movie -> Show Recommendations -> list of recommended movies**
